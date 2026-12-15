@@ -1,0 +1,118 @@
+================================================================================
+MULTILINGUAL & NOISE AUDIT REPORT: All60Kdataset.csv
+================================================================================
+
+Dataset Path : All60Kdataset.csv
+Total Rows   : 61,581
+Columns      : ['Unnamed: 0', 'Headline', 'Content', 'Label', 'Headline_class', 'Headline_flags', 'Content_class', 'Content_flags']
+Label Counts : {1: 48678, 0: 12903}
+
+--------------------------------------------------------------------------------
+1. PER-COLUMN CLASSIFICATION & CONTAMINATION FLAGS
+--------------------------------------------------------------------------------
+
+[Column: Headline]
+  BANGLA_CLEAN                :  61,467  ( 99.81%)
+  BANGLA_WITH_ENGLISH         :     102  (  0.17%)
+  ENGLISH_PRIMARY             :      12  (  0.02%)
+
+  Top Flags in [Headline]:
+    CLEAN                     :  61,581  (100.00%)
+
+[Column: Content]
+  BANGLA_CLEAN                :  61,492  ( 99.86%)
+  BANGLA_WITH_ENGLISH         :      43  (  0.07%)
+  BANGLA_WITH_ARABIC_QUOTE    :      23  (  0.04%)
+  ENGLISH_PRIMARY             :      17  (  0.03%)
+  CONTAM_REAL_HINDI           :       3  (  0.00%)
+  CONTAM_CYRILLIC             :       2  (  0.00%)
+  EMPTY                       :       1  (  0.00%)
+
+  Top Flags in [Content]:
+    CLEAN                     :  61,552  ( 99.95%)
+    AR(4)                     :       4  (  0.01%)
+    HI_REAL(114)              :       2  (  0.00%)
+    AR(8)                     :       2  (  0.00%)
+    AR(59)                    :       2  (  0.00%)
+    CYR(15)                   :       2  (  0.00%)
+    EMPTY                     :       1  (  0.00%)
+    AR(9)                     :       1  (  0.00%)
+    AR(10)                    :       1  (  0.00%)
+    AR(160)                   :       1  (  0.00%)
+
+--------------------------------------------------------------------------------
+2. DEVANAGARI AUDIT: DANDA PUNCTUATION VS REAL HINDI
+--------------------------------------------------------------------------------
+Danda (।) ONLY rows [Bangla Punctuation - Valid] : 61,221
+REAL Hindi/Devanagari letters rows [Contaminated] : 3
+
+Top Devanagari Characters Encountered:
+  U+0964 [।] count=1,229,205 | DEVANAGARI DANDA               <- BANGLA DARI/PUNCTUATION (VALID)
+  U+0965 [॥] count=    983 | DEVANAGARI DOUBLE DANDA        <- BANGLA DARI/PUNCTUATION (VALID)
+  U+0947 [े] count=     32 | DEVANAGARI VOWEL SIGN E        <- REAL HINDI CHAR
+  U+0939 [ह] count=     29 | DEVANAGARI LETTER HA           <- REAL HINDI CHAR
+  U+093E [ा] count=     27 | DEVANAGARI VOWEL SIGN AA       <- REAL HINDI CHAR
+  U+0930 [र] count=     22 | DEVANAGARI LETTER RA           <- REAL HINDI CHAR
+  U+0940 [ी] count=     22 | DEVANAGARI VOWEL SIGN II       <- REAL HINDI CHAR
+  U+0915 [क] count=     20 | DEVANAGARI LETTER KA           <- REAL HINDI CHAR
+  U+0928 [न] count=     19 | DEVANAGARI LETTER NA           <- REAL HINDI CHAR
+  U+0938 [स] count=     16 | DEVANAGARI LETTER SA           <- REAL HINDI CHAR
+  U+092C [ब] count=     14 | DEVANAGARI LETTER BA           <- REAL HINDI CHAR
+  U+0924 [त] count=     14 | DEVANAGARI LETTER TA           <- REAL HINDI CHAR
+  U+092E [म] count=     13 | DEVANAGARI LETTER MA           <- REAL HINDI CHAR
+  U+094B [ो] count=     11 | DEVANAGARI VOWEL SIGN O        <- REAL HINDI CHAR
+  U+092F [य] count=     10 | DEVANAGARI LETTER YA           <- REAL HINDI CHAR
+  U+093F [ि] count=     10 | DEVANAGARI VOWEL SIGN I        <- REAL HINDI CHAR
+  U+0941 [ु] count=      9 | DEVANAGARI VOWEL SIGN U        <- REAL HINDI CHAR
+  U+0948 [ै] count=      9 | DEVANAGARI VOWEL SIGN AI       <- REAL HINDI CHAR
+  U+094D [्] count=      9 | DEVANAGARI SIGN VIRAMA         <- REAL HINDI CHAR
+  U+0917 [ग] count=      8 | DEVANAGARI LETTER GA           <- REAL HINDI CHAR
+  U+0935 [व] count=      7 | DEVANAGARI LETTER VA           <- REAL HINDI CHAR
+  U+0907 [इ] count=      7 | DEVANAGARI LETTER I            <- REAL HINDI CHAR
+  U+091F [ट] count=      7 | DEVANAGARI LETTER TTA          <- REAL HINDI CHAR
+  U+0942 [ू] count=      6 | DEVANAGARI VOWEL SIGN UU       <- REAL HINDI CHAR
+  U+092A [प] count=      6 | DEVANAGARI LETTER PA           <- REAL HINDI CHAR
+
+--------------------------------------------------------------------------------
+3. SAMPLE NOISE & CONTAMINATED ROWS (UP TO 20 SAMPLES)
+--------------------------------------------------------------------------------
+
+[Sample 1] Row Index=6586 | Label=1 | Cat=N/A | Domain=N/A
+  Headline : 'ক্যাটরিনাকে পছন্দ করি, কিন্তু বলার সাহস হয়নি' (ভিডিও)
+  Headline [BANGLA_CLEAN | CLEAN]:
+    'ক্যাটরিনাকে পছন্দ করি, কিন্তু বলার সাহস হয়নি' (ভিডিও)...
+  Content [CONTAM_REAL_HINDI | HI_REAL(114)]:
+    আমির খানের পছন্দের তালিকায় ঠাঁই পাওয়া কত কঠিন তা বলিউডবাসী সকলের জানা। আর খুঁতখুতে আমিরের স্বপ্নের রানী হওয়া তো অলীক ভাবনা! বলিউড এই সুপারস্টার সম্পর্কে এমনটাই ভাবেন সবাই। কিন্তু আমিরও ক্রাশে পড়েন! শুধু ক্রাশেই পড়েননি, যার ওপর ক্রাশ খেয়েছেন তাকে এ কথা জানানোর সাহস যুগিয়ে উঠতে পারেননি এখনও। স্বয়ং আমি...
+----------------------------------------------------------------------
+
+[Sample 2] Row Index=48909 | Label=0 | Cat=N/A | Domain=N/A
+  Headline : বাংলাদেশের ভিডিও ভুয়া ক্যাপশনে ভারতে ভাইরাল
+  Headline [BANGLA_CLEAN | CLEAN]:
+    বাংলাদেশের ভিডিও ভুয়া ক্যাপশনে ভারতে ভাইরাল...
+  Content [CONTAM_REAL_HINDI | HI_REAL(158)]:
+    ভারতে সামাজিক মাধ্যমে একটি ভিডিও ভাইরাল হয়েছে; যার ক্যাপশনে দাবি করা হচ্ছে ভিডিওটি ভারতের। ভিডিওতে দেখা যাচ্ছে, একটি রাস্তার পাশে কয়েকজন তরুণ এক তরুণীকে হেনস্থা করছে। একটি টুইটার হ্যান্ডেলে জুলাই এর ৫ তারিখে আপলোড করা ভিডিওটি ১ লাখের বেশিবার দেখা হয়েছে। इन हरामियों , सुअरो की वजह से देश मे बेटिया Sa...
+----------------------------------------------------------------------
+
+[Sample 3] Row Index=53984 | Label=0 | Cat=N/A | Domain=N/A
+  Headline : ফুটওভারব্রিজের বাম্পার ফলন, আগামী বছর থেকেই রপ্তানি শুরু - Bengal Beats
+  Headline [BANGLA_CLEAN | CLEAN]:
+    ফুটওভারব্রিজের বাম্পার ফলন, আগামী বছর থেকেই রপ্তানি শুরু - Bengal Beats...
+  Content [CONTAM_CYRILLIC | CYR(15)]:
+    যেভাবে প্রতিটা সড়ক দুর্ঘটনার পর আন্ডারপাস আর ফুটওভারব্রিজ নির্মাণ করা হচ্ছে তাতে এক সমীক্ষায় দেখা গেছে একদিন বাংলাদেশ ফুটওভারব্রিজের বাম্পার ফলনে (বিটিভির সূত্রানুযায়ী) সমৃদ্ধ হয়ে নিজের দেশের চাহিদা মিটিয়ে অন্য দেশগুলোতেও রপ্তানি করবে।আর এভাবেই উন্নয়নের জোয়ারে দেশ ভাসতে ভাসতে কিছুদিনের মধ্যেই আমরা ম...
+----------------------------------------------------------------------
+
+[Sample 4] Row Index=59982 | Label=0 | Cat=N/A | Domain=N/A
+  Headline : ক্যাটরিনাকে পছন্দ করি, কিন্তু বলার সাহস হয়নি' (ভিডিও)
+  Headline [BANGLA_CLEAN | CLEAN]:
+    ক্যাটরিনাকে পছন্দ করি, কিন্তু বলার সাহস হয়নি' (ভিডিও)...
+  Content [CONTAM_REAL_HINDI | HI_REAL(114)]:
+    আমির খানের পছন্দের তালিকায় ঠাঁই পাওয়া কত কঠিন তা বলিউডবাসী সকলের জানা। আর খুঁতখুতে আমিরের স্বপ্নের রানী হওয়া তো অলীক ভাবনা! বলিউড এই সুপারস্টার সম্পর্কে এমনটাই ভাবেন সবাই। কিন্তু আমিরও ক্রাশে পড়েন! শুধু ক্রাশেই পড়েননি, যার ওপর ক্রাশ খেয়েছেন তাকে এ কথা জানানোর সাহস যুগিয়ে উঠতে পারেননি এখনও। স্বয়ং আমি...
+----------------------------------------------------------------------
+
+[Sample 5] Row Index=60568 | Label=0 | Cat=N/A | Domain=N/A
+  Headline : ফুটওভারব্রিজের বাম্পার ফলন, আগামী বছর থেকেই রপ্তানি শুরু - Bengal Beats
+  Headline [BANGLA_CLEAN | CLEAN]:
+    ফুটওভারব্রিজের বাম্পার ফলন, আগামী বছর থেকেই রপ্তানি শুরু - Bengal Beats...
+  Content [CONTAM_CYRILLIC | CYR(15)]:
+    যেভাবে প্রতিটা সড়ক দুর্ঘটনার পর আন্ডারপাস আর ফুটওভারব্রিজ নির্মাণ করা হচ্ছে তাতে এক সমীক্ষায় দেখা গেছে একদিন বাংলাদেশ ফুটওভারব্রিজের বাম্পার ফলনে (বিটিভির সূত্রানুযায়ী) সমৃদ্ধ হয়ে নিজের দেশের চাহিদা মিটিয়ে অন্য দেশগুলোতেও রপ্তানি করবে।আর এভাবেই উন্নয়নের জোয়ারে দেশ ভাসতে ভাসতে কিছুদিনের মধ্যেই আমরা ম...
+----------------------------------------------------------------------

@@ -1,0 +1,76 @@
+{
+ "human_fake": {
+  "n": 8057,
+  "pairs_cos_ge_0.85": 1852,
+  "of_which_verified_J_ge_0.75": 701,
+  "extra_links_via_ai_rewrites": 972,
+  "clusters": 6578,
+  "articles_in_multi_member_clusters": 2559,
+  "largest_cluster": 10,
+  "split_counts": {
+   "train": 5641,
+   "val": 1209,
+   "test": 1207
+  },
+  "residue_rows_before": 181,
+  "residue_rows_after": 0,
+  "rows_changed_by_cleaning": 440,
+  "no_sentence_punct": 1437
+ },
+ "ai_fake": {
+  "n": 118501,
+  "unmatched_source": 0,
+  "paired_core_articles": 6548,
+  "split_counts_by_model": {
+   "deepseek-v4-flash": {
+    "train": 14689,
+    "test": 3132,
+    "val": 3095
+   },
+   "gemini-35-flash-lite": {
+    "train": 12261,
+    "test": 2609,
+    "val": 2574
+   },
+   "gemma-4-26b": {
+    "train": 14730,
+    "test": 3187,
+    "val": 3152
+   },
+   "gpt-oss-20b": {
+    "train": 13991,
+    "test": 3041,
+    "val": 3004
+   },
+   "mistral-ministral-8b": {
+    "train": 13023,
+    "test": 2826,
+    "val": 2738
+   },
+   "qwen38-27b": {
+    "train": 14285,
+    "val": 3087,
+    "test": 3077
+   }
+  }
+ },
+ "real": {
+  "n": 45288,
+  "pairs_cos_ge_0.85": 9455,
+  "clusters": 38538,
+  "articles_in_multi_member_clusters": 11246,
+  "largest_cluster": 21,
+  "split_counts": {
+   "train": 31701,
+   "test": 6796,
+   "val": 6791
+  },
+  "balanced_counts": {
+   "train": 5641,
+   "val": 1209,
+   "test": 1207
+  },
+  "balanced_residue_rows_before": 53,
+  "balanced_residue_rows_after": 0
+ }
+}

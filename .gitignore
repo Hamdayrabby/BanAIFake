@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Dataset tables, source CSVs & release archives (host on Zenodo, not GitHub)
+/data/
+/annotation/
+*.parquet
+All60Kdataset.csv
+categorized_human_fake_12k_4domain.csv
+*.zip
+
+# Generated experiment results & logs
+/results/
+*.log

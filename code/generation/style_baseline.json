@@ -1,0 +1,389 @@
+{
+ "real_label_used": "1",
+ "real": {
+  "n": 6000,
+  "chars": {
+   "mean": 1828.188,
+   "median": 1416,
+   "pct_present": 100.0
+  },
+  "words": {
+   "mean": 283.8097,
+   "median": 218,
+   "pct_present": 100.0
+  },
+  "paras": {
+   "mean": 1.0,
+   "median": 1,
+   "pct_present": 100.0
+  },
+  "sents": {
+   "mean": 22.0625,
+   "median": 16,
+   "pct_present": 100.0
+  },
+  "mean_para_chars": {
+   "mean": 1828.188,
+   "median": 1416.0,
+   "pct_present": 100.0
+  },
+  "mean_sent_words": {
+   "mean": 14.0704,
+   "median": 13.0909,
+   "pct_present": 100.0
+  },
+  "mean_word_chars": {
+   "mean": 5.346,
+   "median": 5.3285,
+   "pct_present": 100.0
+  },
+  "type_token_ratio": {
+   "mean": 0.708,
+   "median": 0.7148,
+   "pct_present": 100.0
+  },
+  "bangla_ratio": {
+   "mean": 0.9992,
+   "median": 1.0,
+   "pct_present": 99.98
+  },
+  "bn_digits": {
+   "mean": 18.1038,
+   "median": 11,
+   "pct_present": 91.95
+  },
+  "ascii_digits": {
+   "mean": 0.0963,
+   "median": 0,
+   "pct_present": 0.78
+  },
+  "bn_digit_share": {
+   "mean": 0.9973,
+   "median": 1.0,
+   "pct_present": 99.89
+  },
+  "double_newline": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "single_newline": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_em_dash": {
+   "mean": 0.065,
+   "median": 0,
+   "pct_present": 3.23
+  },
+  "ch_en_dash": {
+   "mean": 0.035,
+   "median": 0,
+   "pct_present": 1.75
+  },
+  "ch_nb_hyphen": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_fig_dash": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_hyphen": {
+   "mean": 2.589,
+   "median": 1,
+   "pct_present": 71.5
+  },
+  "ch_horiz_bar": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_lsquo": {
+   "mean": 1.3683,
+   "median": 0,
+   "pct_present": 39.45
+  },
+  "ch_rsquo": {
+   "mean": 1.5873,
+   "median": 0,
+   "pct_present": 45.55
+  },
+  "ch_ldquo": {
+   "mean": 0.0995,
+   "median": 0,
+   "pct_present": 4.05
+  },
+  "ch_rdquo": {
+   "mean": 0.0883,
+   "median": 0,
+   "pct_present": 3.92
+  },
+  "ch_straight_dquote": {
+   "mean": 0.039,
+   "median": 0,
+   "pct_present": 0.62
+  },
+  "ch_straight_squote": {
+   "mean": 0.3115,
+   "median": 0,
+   "pct_present": 8.08
+  },
+  "ch_ellipsis_char": {
+   "mean": 0.0042,
+   "median": 0,
+   "pct_present": 0.27
+  },
+  "ch_bullet": {
+   "mean": 0.011,
+   "median": 0,
+   "pct_present": 0.13
+  },
+  "ch_nbsp": {
+   "mean": 1.6817,
+   "median": 0,
+   "pct_present": 40.57
+  },
+  "ch_zwnj": {
+   "mean": 0.2525,
+   "median": 0,
+   "pct_present": 4.27
+  },
+  "ch_zwj": {
+   "mean": 0.0377,
+   "median": 0,
+   "pct_present": 2.43
+  },
+  "ch_danda": {
+   "mean": 21.0878,
+   "median": 16,
+   "pct_present": 99.78
+  },
+  "md_bold": {
+   "mean": 0.002,
+   "median": 0,
+   "pct_present": 0.17
+  },
+  "md_heading": {
+   "mean": 0.0002,
+   "median": 0,
+   "pct_present": 0.02
+  },
+  "md_bullet": {
+   "mean": 0.0005,
+   "median": 0,
+   "pct_present": 0.05
+  },
+  "md_numlist": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "md_rule": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "label_colon": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  }
+ },
+ "human_fake": {
+  "n": 6000,
+  "chars": {
+   "mean": 1938.4547,
+   "median": 1570,
+   "pct_present": 100.0
+  },
+  "words": {
+   "mean": 306.2883,
+   "median": 249,
+   "pct_present": 100.0
+  },
+  "paras": {
+   "mean": 1.579,
+   "median": 1,
+   "pct_present": 100.0
+  },
+  "sents": {
+   "mean": 21.5207,
+   "median": 18,
+   "pct_present": 100.0
+  },
+  "mean_para_chars": {
+   "mean": 1811.6125,
+   "median": 1458.0,
+   "pct_present": 100.0
+  },
+  "mean_sent_words": {
+   "mean": 15.4629,
+   "median": 14.1,
+   "pct_present": 100.0
+  },
+  "mean_word_chars": {
+   "mean": 5.2179,
+   "median": 5.2107,
+   "pct_present": 100.0
+  },
+  "type_token_ratio": {
+   "mean": 0.707,
+   "median": 0.7085,
+   "pct_present": 100.0
+  },
+  "bangla_ratio": {
+   "mean": 0.9897,
+   "median": 1.0,
+   "pct_present": 99.98
+  },
+  "bn_digits": {
+   "mean": 10.7122,
+   "median": 5,
+   "pct_present": 72.23
+  },
+  "ascii_digits": {
+   "mean": 1.3485,
+   "median": 0,
+   "pct_present": 5.67
+  },
+  "bn_digit_share": {
+   "mean": 0.9554,
+   "median": 1.0,
+   "pct_present": 98.9
+  },
+  "double_newline": {
+   "mean": 0.5837,
+   "median": 0,
+   "pct_present": 7.97
+  },
+  "single_newline": {
+   "mean": 1.419,
+   "median": 0,
+   "pct_present": 15.88
+  },
+  "ch_em_dash": {
+   "mean": 0.0652,
+   "median": 0,
+   "pct_present": 2.82
+  },
+  "ch_en_dash": {
+   "mean": 0.0848,
+   "median": 0,
+   "pct_present": 4.7
+  },
+  "ch_nb_hyphen": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_fig_dash": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "ch_hyphen": {
+   "mean": 2.6605,
+   "median": 1,
+   "pct_present": 63.27
+  },
+  "ch_horiz_bar": {
+   "mean": 0.012,
+   "median": 0,
+   "pct_present": 0.82
+  },
+  "ch_lsquo": {
+   "mean": 0.9912,
+   "median": 0,
+   "pct_present": 25.57
+  },
+  "ch_rsquo": {
+   "mean": 1.081,
+   "median": 0,
+   "pct_present": 30.15
+  },
+  "ch_ldquo": {
+   "mean": 0.2725,
+   "median": 0,
+   "pct_present": 13.03
+  },
+  "ch_rdquo": {
+   "mean": 0.267,
+   "median": 0,
+   "pct_present": 11.98
+  },
+  "ch_straight_dquote": {
+   "mean": 0.6783,
+   "median": 0,
+   "pct_present": 5.83
+  },
+  "ch_straight_squote": {
+   "mean": 0.8102,
+   "median": 0,
+   "pct_present": 16.63
+  },
+  "ch_ellipsis_char": {
+   "mean": 0.0447,
+   "median": 0,
+   "pct_present": 2.77
+  },
+  "ch_bullet": {
+   "mean": 0.001,
+   "median": 0,
+   "pct_present": 0.02
+  },
+  "ch_nbsp": {
+   "mean": 0.771,
+   "median": 0,
+   "pct_present": 15.7
+  },
+  "ch_zwnj": {
+   "mean": 0.1113,
+   "median": 0,
+   "pct_present": 3.4
+  },
+  "ch_zwj": {
+   "mean": 0.0587,
+   "median": 0,
+   "pct_present": 2.95
+  },
+  "ch_danda": {
+   "mean": 18.9253,
+   "median": 16,
+   "pct_present": 99.72
+  },
+  "md_bold": {
+   "mean": 0.0667,
+   "median": 0,
+   "pct_present": 2.13
+  },
+  "md_heading": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "md_bullet": {
+   "mean": 0.0142,
+   "median": 0,
+   "pct_present": 1.42
+  },
+  "md_numlist": {
+   "mean": 0.0073,
+   "median": 0,
+   "pct_present": 0.22
+  },
+  "md_rule": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  },
+  "label_colon": {
+   "mean": 0.0,
+   "median": 0,
+   "pct_present": 0.0
+  }
+ }
+}

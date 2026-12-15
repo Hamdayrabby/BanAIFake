@@ -1,0 +1,127 @@
+{
+ "gpt-oss-20b": {
+  "total_rows": 24171,
+  "accepted": 20036,
+  "rejected": 4135,
+  "accepted_per_style": {
+   "1": 7241,
+   "2": 7059,
+   "4": 5736
+  },
+  "reject_tally": {
+   "disclaimer_added": 956,
+   "too_long": 536,
+   "near_copy_of_source": 475,
+   "refusal": 44,
+   "cot_leak": 34,
+   "too_short": 2071,
+   "repetition_loop": 4,
+   "empty": 15
+  }
+ },
+ "mistral-ministral-8b": {
+  "total_rows": 24171,
+  "accepted": 18587,
+  "rejected": 5584,
+  "accepted_per_style": {
+   "1": 6485,
+   "2": 6338,
+   "4": 5764
+  },
+  "reject_tally": {
+   "too_long": 3001,
+   "disclaimer_added": 928,
+   "cot_leak": 112,
+   "refusal": 60,
+   "too_short": 1481,
+   "near_copy_of_source": 2
+  }
+ },
+ "qwen38-27b": {
+  "total_rows": 24171,
+  "accepted": 20449,
+  "rejected": 3722,
+  "accepted_per_style": {
+   "4": 6364,
+   "1": 7119,
+   "2": 6966
+  },
+  "reject_tally": {
+   "too_long": 886,
+   "too_short": 1018,
+   "disclaimer_added": 903,
+   "near_copy_of_source": 540,
+   "repetition_loop": 129,
+   "refusal": 47,
+   "script_mixed": 147,
+   "truncated": 44,
+   "cot_leak": 5,
+   "empty": 3
+  }
+ },
+ "deepseek-v4-flash": {
+  "total_rows": 24171,
+  "accepted": 20916,
+  "rejected": 3255,
+  "accepted_per_style": {
+   "1": 7306,
+   "2": 6728,
+   "4": 6882
+  },
+  "reject_tally": {
+   "script_mixed": 387,
+   "near_copy_of_source": 191,
+   "too_long": 1940,
+   "too_short": 259,
+   "disclaimer_added": 391,
+   "truncated": 77,
+   "refusal": 7,
+   "cot_leak": 3
+  }
+ },
+ "gemma-4-26b": {
+  "total_rows": 24171,
+  "accepted": 21069,
+  "rejected": 3102,
+  "accepted_per_style": {
+   "1": 7391,
+   "2": 6947,
+   "4": 6731
+  },
+  "reject_tally": {
+   "disclaimer_added": 303,
+   "too_long": 1872,
+   "script_mixed": 197,
+   "truncated": 6,
+   "too_short": 705,
+   "cot_leak": 7,
+   "near_copy_of_source": 9,
+   "repetition_loop": 3
+  }
+ },
+ "gemini-35-flash-lite": {
+  "total_rows": 24161,
+  "accepted": 17444,
+  "rejected": 6717,
+  "accepted_per_style": {
+   "1": 6092,
+   "4": 5418,
+   "2": 5934
+  },
+  "reject_tally": {
+   "disclaimer_added": 275,
+   "too_long": 3241,
+   "too_short": 2551,
+   "near_copy_of_source": 306,
+   "script_mixed": 339,
+   "refusal": 1,
+   "truncated": 3,
+   "repetition_loop": 1
+  }
+ },
+ "_totals": {
+  "total_rows": 145016,
+  "accepted": 118501,
+  "rejected": 26515
+ }
+}
